@@ -1,0 +1,27 @@
+🚀 Starting Performance Test with CPU Monitoring...
+
+🐳 Starting Docker containers...
+ Container experiment-mongo-1  Running
+ Container experiment-grpc-1  Running
+ Container experiment-api-1  Running
+⏳ Waiting for containers to be ready...
+📊 Starting CPU monitoring in background...
+🔍 Starting CPU monitoring... (Press Ctrl+C to stop)
+📊 Output: /Users/vinzentschmid/Library/CloudStorage/OneDrive-FHJOANNEUM/Studium/Master/Semester3/WissenschaftlichesArbeiten/Experiment/results/cpu_metrics.csv
+
+🔥 Starting k6 performance test...
+
+experiment-grpc-1              CPU:   0.00%  MEM:    33.15 MB /     7837 MB (  0.42%)
+experiment-api-1               CPU:   2.74%  MEM:    71.82 MB /     7837 MB (  0.92%)
+experiment-mongo-1             CPU:   0.52%  MEM:    95.25 MB /     7837 MB (  1.22%)
+---
+ Container experiment-mongo-1  Running
+ Container experiment-grpc-1  Running
+ Container experiment-api-1  Running
+ Container experiment-k6-1  Creating
+ Container experiment-k6-1  Created
+Attaching to k6-1
+experiment-grpc-1              CPU:   0.00%  MEM:    33.15 MB /     7837 MB (  0.42%)
+experiment-api-1               CPU:   0.00%  MEM:     71.7 MB /     7837 MB (  0.91%)
+experiment-mongo-1             CPU:   0.58%  MEM:    95.26 MB /     7837 MB (  1.22%)
+---

@@ -1,0 +1,8 @@
+# K6 test results
+*.json
+*.txt
+*.html
+*.csv
+
+# Keep this directory structure
+!.gitignore

@@ -1,0 +1,64 @@
+services:
+  mongo:
+    image: mongo:6.0
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_DATABASE: experimentdb
+    volumes:
+      - mongo-data:/data/db
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: ["node", "src/index.js"]
+    ports:
+      - "3000:3000"
+    environment:
+      - MONGO_URI=mongodb://mongo:27017/experimentdb
+      - PORT=3000
+    depends_on:
+      - mongo
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:3000/items"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+      start_period: 10s
+
+  grpc:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: ["node", "src/grpc_server.js"]
+    ports:
+      - "50051:50051"
+    environment:
+      - MONGO_URI=mongodb://mongo:27017/experimentdb
+    depends_on:
+      - mongo
+    restart: unless-stopped
+
+  # k6 service to run load tests inside the Docker network
+  k6:
+    build:
+      context: .
+      dockerfile: Dockerfile.k6
+    environment:
+      - REST_BASE=http://api:3000
+      - GRPC_ADDR=grpc:50051
+      - PROTO_PATH=/scripts/protos/items.proto
+    volumes:
+      - ./results:/results
+    depends_on:
+      api:
+        condition: service_healthy
+      grpc:
+        condition: service_started
+
+volumes:
+  mongo-data:
+    name: experiment-mongo-data

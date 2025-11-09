@@ -1,0 +1,33 @@
+{
+  "name": "experiment-api",
+  "version": "1.0.0",
+  "description": "REST API with MongoDB for Experiment",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "seed": "node src/seeder.js",
+    "grpc-server": "node src/grpc_server.js",
+    "grpc-client": "node src/grpc_client.js",
+    "test": "docker-compose up --build --abort-on-container-exit k6",
+    "test:monitor": "./run_test_with_monitoring.sh",
+    "generate:charts": "python3 scripts/generate_excel_charts.py",
+    "generate:presentation": "python3 scripts/generate_presentation.py",
+    "analyze": "npm run test:monitor && npm run generate:charts",
+    "full-analysis": "npm run test:monitor && npm run generate:charts && npm run generate:presentation"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.0.5",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "@grpc/grpc-js": "^1.9.4",
+    "@grpc/proto-loader": "^0.7.7"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}

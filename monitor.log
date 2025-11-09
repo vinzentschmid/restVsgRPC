@@ -1,0 +1,107 @@
+🔍 Starting CPU monitoring... (Press Ctrl+C to stop)
+📊 Output: /Users/vinzentschmid/Library/CloudStorage/OneDrive-FHJOANNEUM/Studium/Master/Semester3/WissenschaftlichesArbeiten/Experiment/results/cpu_metrics.csv
+
+experiment-api-1               CPU:   0.00%  MEM:    49.52 MB /     7837 MB (  0.63%)
+experiment-grpc-1              CPU:   0.00%  MEM:    30.33 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   0.63%  MEM:    72.28 MB /     7837 MB (  0.92%)
+---
+experiment-api-1               CPU:   0.70%  MEM:    53.86 MB /     7837 MB (  0.69%)
+experiment-grpc-1              CPU:   0.00%  MEM:    30.44 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   0.51%  MEM:    72.23 MB /     7837 MB (  0.92%)
+---
+experiment-api-1               CPU:   0.00%  MEM:    53.86 MB /     7837 MB (  0.69%)
+experiment-grpc-1              CPU:   0.00%  MEM:    30.44 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   0.51%  MEM:    72.49 MB /     7837 MB (  0.92%)
+---
+experiment-api-1               CPU:   0.00%  MEM:    67.43 MB /     7837 MB (  0.86%)
+experiment-grpc-1              CPU:   0.00%  MEM:    30.44 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   0.47%  MEM:    72.24 MB /     7837 MB (  0.92%)
+---
+experiment-api-1               CPU:   0.00%  MEM:    68.43 MB /     7837 MB (  0.87%)
+experiment-grpc-1              CPU:   0.00%  MEM:    30.48 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   0.48%  MEM:    72.22 MB /     7837 MB (  0.92%)
+---
+experiment-api-1               CPU:   7.67%  MEM:    68.68 MB /     7837 MB (  0.88%)
+experiment-grpc-1              CPU:   0.00%  MEM:    30.48 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   0.71%  MEM:    72.47 MB /     7837 MB (  0.92%)
+---
+experiment-api-1               CPU:   0.00%  MEM:     68.5 MB /     7837 MB (  0.87%)
+experiment-grpc-1              CPU:   0.00%  MEM:    30.48 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   0.86%  MEM:    72.23 MB /     7837 MB (  0.92%)
+---
+experiment-api-1               CPU:   0.00%  MEM:    70.01 MB /     7837 MB (  0.89%)
+experiment-grpc-1              CPU:   0.00%  MEM:    30.52 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   0.82%  MEM:    72.47 MB /     7837 MB (  0.92%)
+---
+experiment-api-1               CPU:   6.12%  MEM:    70.24 MB /     7837 MB (  0.90%)
+experiment-grpc-1              CPU:   0.00%  MEM:    30.52 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   0.45%  MEM:    72.22 MB /     7837 MB (  0.92%)
+---
+experiment-api-1               CPU:   0.00%  MEM:    70.15 MB /     7837 MB (  0.90%)
+experiment-grpc-1              CPU:   0.00%  MEM:    30.52 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   0.54%  MEM:    72.22 MB /     7837 MB (  0.92%)
+---
+experiment-api-1               CPU:   0.00%  MEM:    70.44 MB /     7837 MB (  0.90%)
+experiment-grpc-1              CPU:   0.00%  MEM:    30.57 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   0.35%  MEM:    72.22 MB /     7837 MB (  0.92%)
+---
+experiment-api-1               CPU:   7.70%  MEM:    70.47 MB /     7837 MB (  0.90%)
+experiment-grpc-1              CPU:   0.00%  MEM:    30.57 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   0.59%  MEM:    72.47 MB /     7837 MB (  0.92%)
+---
+experiment-api-1               CPU:   0.00%  MEM:    70.39 MB /     7837 MB (  0.90%)
+experiment-grpc-1              CPU:   0.00%  MEM:    30.57 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   0.29%  MEM:    72.47 MB /     7837 MB (  0.92%)
+---
+experiment-api-1               CPU:   0.00%  MEM:    71.11 MB /     7837 MB (  0.91%)
+experiment-grpc-1              CPU:   0.00%  MEM:    30.61 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   0.66%  MEM:    72.79 MB /     7837 MB (  0.93%)
+---
+experiment-api-1               CPU:   0.01%  MEM:    71.36 MB /     7837 MB (  0.91%)
+experiment-grpc-1              CPU:   0.00%  MEM:    30.61 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   0.46%  MEM:    73.04 MB /     7837 MB (  0.93%)
+---
+experiment-api-1               CPU:   9.34%  MEM:    71.74 MB /     7837 MB (  0.92%)
+experiment-grpc-1              CPU:   0.29%  MEM:    30.66 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   1.32%  MEM:    72.54 MB /     7837 MB (  0.93%)
+---
+experiment-api-1               CPU:   0.00%  MEM:    71.51 MB /     7837 MB (  0.91%)
+experiment-grpc-1              CPU:   0.00%  MEM:    30.66 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   0.73%  MEM:    72.79 MB /     7837 MB (  0.93%)
+---
+experiment-api-1               CPU:   0.00%  MEM:    71.55 MB /     7837 MB (  0.91%)
+experiment-grpc-1              CPU:   0.00%  MEM:    30.66 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   0.43%  MEM:    72.54 MB /     7837 MB (  0.93%)
+---
+experiment-api-1               CPU:  12.96%  MEM:    74.22 MB /     7837 MB (  0.95%)
+experiment-grpc-1              CPU:   0.00%  MEM:    30.68 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   0.52%  MEM:    72.54 MB /     7837 MB (  0.93%)
+---
+experiment-api-1               CPU:   0.00%  MEM:    73.77 MB /     7837 MB (  0.94%)
+experiment-grpc-1              CPU:   0.00%  MEM:    30.68 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   0.73%  MEM:    72.79 MB /     7837 MB (  0.93%)
+---
+experiment-api-1               CPU:   0.02%  MEM:     73.9 MB /     7837 MB (  0.94%)
+experiment-grpc-1              CPU:   0.00%  MEM:    30.68 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   0.43%  MEM:    73.04 MB /     7837 MB (  0.93%)
+---
+experiment-api-1               CPU:   3.56%  MEM:    31.15 MB /     7837 MB (  0.40%)
+experiment-grpc-1              CPU:   0.33%  MEM:    30.73 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   1.09%  MEM:    73.01 MB /     7837 MB (  0.93%)
+---
+experiment-api-1               CPU:   0.00%  MEM:    48.98 MB /     7837 MB (  0.62%)
+experiment-grpc-1              CPU:   0.00%  MEM:    30.73 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   0.42%  MEM:    72.54 MB /     7837 MB (  0.93%)
+---
+experiment-api-1               CPU:   0.00%  MEM:    54.83 MB /     7837 MB (  0.70%)
+experiment-grpc-1              CPU:   0.00%  MEM:    30.73 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   0.45%  MEM:    72.79 MB /     7837 MB (  0.93%)
+---
+experiment-api-1               CPU:   7.53%  MEM:    68.55 MB /     7837 MB (  0.87%)
+experiment-grpc-1              CPU:   0.00%  MEM:    30.79 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   0.74%  MEM:    72.54 MB /     7837 MB (  0.93%)
+---
+experiment-api-1               CPU:   0.00%  MEM:    68.41 MB /     7837 MB (  0.87%)
+experiment-grpc-1              CPU:   0.00%  MEM:    30.79 MB /     7837 MB (  0.39%)
+experiment-mongo-1             CPU:   0.44%  MEM:    72.79 MB /     7837 MB (  0.93%)
+---
